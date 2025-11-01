@@ -1,0 +1,99 @@
+/* Background with gradient */
+.login-container {
+  height: 100vh;
+  width: 100%;
+  background: linear-gradient(135deg, #36d1dc, #5b86e5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Card style */
+.login-box {
+  background: #fff;
+  padding: 2.5rem 3rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  width: 360px;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Title & subtitle */
+.login-title {
+  font-size: 1.8rem;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.login-subtitle {
+  color: #777;
+  margin-bottom: 1.8rem;
+}
+
+/* Input styling */
+.input-group {
+  margin-bottom: 1rem;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  outline: none;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.input-group input:focus {
+  border-color: #5b86e5;
+  box-shadow: 0 0 5px rgba(91, 134, 229, 0.5);
+}
+
+/* Button styling */
+.login-btn {
+  width: 100%;
+  background: #5b86e5;
+  color: #fff;
+  border: none;
+  padding: 0.9rem;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.login-btn:hover {
+  background: #36d1dc;
+}
+
+/* Register text */
+.register-text {
+  margin-top: 1rem;
+  color: #555;
+}
+
+.register-link {
+  color: #5b86e5;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.register-link:hover {
+  color: #36d1dc;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
